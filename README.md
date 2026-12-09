@@ -108,7 +108,7 @@ Each sample contains four numerical features describing sepal and petal measurem
 
 ### Why the Iris Dataset?
 
-Its relatively small size and four numerical features make it suitable for evaluating custom algorithm implementations. It also a managebale dataset for exploring Decision Trees and Random FOrest behviour without focusing on computational efficiency. 
+Its relatively small size and four numerical features make it suitable for evaluating custom algorithm implementations. It is also a manageabale dataset for exploring Decision Trees and Random Forest behaviour without focusing on computational efficiency. 
 
 ### Methodology
 
@@ -162,7 +162,7 @@ These results are specific to the Iris dataset and the experimental settings use
 Clone the repository and navigate to the project directory:
 
 ```bash
-git clone https://github.com/saud_ghani/classical-ml-python.git
+git clone https://github.com/SaudGhani/classical-ml-python.git
 cd classical-ml-python
 ```
 
@@ -185,7 +185,7 @@ source .venv/bin/activate
 Install the dependencies:
 
 ```
-pip install numpy pandas matplotlib seaborn scikit-learn scipy jupyter pytest
+python -m pip install -r requirements.txt
 ```
 
 NumPy is used for the core algorithm calculations. Scikit-learn for estimator compatibility, datasets, evaluation tools and reference implementations.
